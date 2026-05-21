@@ -1,0 +1,110 @@
+{
+  "maintainer": "SouthStar Labs",
+  "name": "piqlo-repo",
+  "packages": [
+    {
+      "author": "SouthStar Labs",
+      "category": "Demos",
+      "description": "A friendly hello-world app for Piqo Place",
+      "featured": true,
+      "kind": "app",
+      "slug": "hello-piqlo",
+      "tags": [
+        "demo",
+        "hello",
+        "starter"
+      ],
+      "title": "Hello Piqlo",
+      "version": "1.0.0"
+    },
+    {
+      "author": "SouthStar Labs",
+      "category": "Games",
+      "description": "A mini number guessing game packaged for Piqo Place",
+      "featured": false,
+      "kind": "app",
+      "slug": "guess-game",
+      "tags": [
+        "game",
+        "demo",
+        "fun"
+      ],
+      "title": "Guess the Number",
+      "version": "1.0.0"
+    },
+    {
+      "author": "SouthStar Labs",
+      "category": "Libraries",
+      "description": "Shared math helpers for embedded Piqo hosts",
+      "featured": false,
+      "kind": "spf-library",
+      "slug": "math-kit",
+      "tags": [
+        "spf",
+        "math",
+        "library"
+      ],
+      "title": "Math Kit SPF Library",
+      "version": "1.0.0"
+    },
+    {
+      "author": "SouthStar Labs",
+      "category": "Libraries",
+      "description": "Core shared initialization for multi-file Piqo projects",
+      "featured": false,
+      "kind": "spf-library",
+      "slug": "spf-core-lib",
+      "tags": [
+        "spf",
+        "core"
+      ],
+      "title": "SPF Core Library",
+      "version": "1.0.0"
+    },
+    {
+      "author": "SouthStar Labs",
+      "category": "Libraries",
+      "description": "Color name helpers for creative coding hosts",
+      "featured": false,
+      "kind": "spf-library",
+      "slug": "colors-util",
+      "tags": [
+        "spf",
+        "colors",
+        "creative"
+      ],
+      "title": "Colors Util",
+      "version": "1.0.0"
+    },
+    {
+      "author": "SouthStar Labs",
+      "category": "Tools",
+      "description": "Standalone Piqo interpreter installable via Piqo Place",
+      "featured": true,
+      "kind": "tool",
+      "slug": "piqo-interpreter",
+      "tags": [
+        "interpreter",
+        "runtime",
+        "piqo"
+      ],
+      "title": "Piqo Interpreter",
+      "version": "1.0.0"
+    },
+    {
+      "author": "SouthStar Labs",
+      "category": "Tools",
+      "description": "Package Piqlo apps into .piqlo.app and .piqlo.profile files",
+      "featured": false,
+      "kind": "tool",
+      "slug": "piqlo-packager-tool",
+      "tags": [
+        "packager",
+        "piqlo",
+        "tools"
+      ],
+      "title": "Piqlo Packager",
+      "version": "1.0.0"
+    }
+  ]
+}
